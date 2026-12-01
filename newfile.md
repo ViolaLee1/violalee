@@ -17,7 +17,7 @@
 3. Three
 _______________
 'Steph Curry' GSW
-'''
+```
 # code block
 print("Steph Curry")
-'''
+```
