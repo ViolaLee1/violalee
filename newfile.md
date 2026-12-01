@@ -1,22 +1,14 @@
-*Steph Curry*
-**Steph Curry*
-# Steph Curry
 ## Steph Curry
+![Image](https://cdn.nba.com/headshots/nba/latest/1040x760/201939.png)
 [Link](https://en.wikipedia.org/wiki/Stephen_Curry)
 >Golden State Warriors
-* Steph Curry
+* Steph Curry 
 * Yaxel Lendeborg
 * Jimmy Butler
 * Draymond Green
 * Brandon Podziemski
 * DeAnthony Melton
 * Moses Moody
-1. One
-2. Two
-3. Three
-_______________
-'Steph Curry' GSW
-```
-# code block
-print("Steph Curry")
-```
+* Charles Bassey
+* Brandon Williams
+* Gui Santos
