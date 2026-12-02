@@ -19,8 +19,7 @@ title: Steph Curry
 * Brandon Williams
 * Gui Santos
 
-
-<img id="bouncer" src="warriors-logo.png" alt="Warriors Logo" style="position: fixed; top: 50px; left: 50px; width: 80px; z-index: 9999; pointer-events: none; user-select: none;">
+<img id="bouncer" src="{{ '/warriors-logo.png' | relative_url }}" alt="Warriors Logo" style="position: fixed; top: 50px; left: 50px; width: 80px; z-index: 9999; pointer-events: none; user-select: none;">
 
 <script>
   const bouncer = document.getElementById("bouncer");
