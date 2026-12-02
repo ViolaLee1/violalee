@@ -1,1 +1,1 @@
-[Steph Curry](newfile.md)
+[Click](newfile.md)
