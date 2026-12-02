@@ -13,7 +13,10 @@
 * Brandon Williams
 * Gui Santos
 
-
+---
+layout: default
+title: Steph Curry
+---
 <div id="bouncer" style="position: fixed; top: 50px; left: 50px; font-size: 50px; z-index: 9999; pointer-events: none; user-select: none;">🏀</div>
 
 <script>
